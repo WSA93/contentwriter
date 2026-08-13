@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clara Vance | High-Converting SEO & Content Copywriter</title>
+    
+    <!-- Google Fonts: Poppins & Playfair Display for editorial contrast -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FDFBF0',
+                        sage: {
+                            50: '#F4F7F3',
+                            100: '#E8EFE6',
+                            200: '#D1DDD0',
+                            300: '#B5C7B3',
+                            400: '#8FA88B',
+                            DEFAULT: '#465940', // User primary color
+                            600: '#3D4E37',
+                            700: '#32402E',
+                            800: '#273124',
+                            900: '#181E16',
+                        },
+                        charcoal: '#1C221A'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    boxShadow: {
+                        'premium': '0 20px 50px -12px rgba(70, 89, 64, 0.08)',
+                        'premium-hover': '0 30px 60px -15px rgba(70, 89, 64, 0.15)'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body {
+            background-color: #FDFBF0;
+            color: #1C221A;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* Custom scrollbar matching sage styling */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FDFBF0;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #465940;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #32402E;
+        }
+
+        /* Reveal transitions */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Dynamic focus animations for inputs */
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #465940 !important;
+            box-shadow: 0 0 0 3px rgba(70, 89, 64, 0.15);
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden selection:bg-sage selection:text-cream">
+
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-6 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="text-xl md:text-2xl font-bold tracking-tight text-sage flex items-center gap-2">
+                <span class="font-serif italic text-2xl md:text-3xl">c.v.</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-sage"></span>
+            </a>
+            
+            <!-- Desktop Links -->
+            <div class="hidden md:flex items-center gap-10 font-medium text-sm text-charcoal/80">
+                <a href="#about" class="hover:text-sage transition-colors">The Writer</a>
+                <a href="#services" class="hover:text-sage transition-colors">Services</a>
+                <a href="#sandbox" class="hover:text-sage transition-colors">Before/After</a>
+                <a href="#portfolio" class="hover:text-sage transition-colors">Portfolio</a>
+                <a href="#calculator" class="hover:text-sage transition-colors">Scope Planner</a>
+                <a href="#contact" class="bg-sage text-cream px-6 py-2.5 rounded-full hover:bg-sage-700 hover:shadow-lg transition-all duration-300">Start Project</a>
+            </div>
+
+            <!-- Mobile Toggle Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-3xl focus:outline-none text-sage" aria-label="Toggle Menu">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Overlay Menu -->
+        <div id="mobile-menu" class="fixed inset-0 bg-cream z-40 hidden flex-col items-center justify-center gap-8 text-xl font-medium text-sage">
+            <button id="close-menu-btn" class="absolute top-6 right-6 text-3xl focus:outline-none" aria-label="Close Menu">
+                <i class="ph ph-x"></i>
+            </button>
+            <a href="#about" class="mobile-link hover:underline">The Writer</a>
+            <a href="#services" class="mobile-link hover:underline">Services</a>
+            <a href="#sandbox" class="mobile-link hover:underline">Before/After</a>
+            <a href="#portfolio" class="mobile-link hover:underline">Portfolio</a>
+            <a href="#calculator" class="mobile-link hover:underline">Scope Planner</a>
+            <a href="#contact" class="mobile-link bg-sage text-cream px-8 py-3 rounded-full hover:bg-sage-700 transition-colors">Start Project</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center pt-28 pb-16 px-6 md:px-12 relative overflow-hidden bg-cream">
+        <!-- Abstract Botanical SVGs to mimic high-end copywriting agency branding -->
+        <div class="absolute -top-12 -right-12 w-96 h-96 opacity-10 text-sage pointer-events-none">
+            <svg viewBox="0 0 100 100" fill="currentColor" class="w-full h-full">
+                <path d="M30,90 Q50,50 70,90 Q90,30 50,10 Q10,30 30,90 Z" />
+            </svg>
+        </div>
+        <div class="absolute -bottom-24 -left-24 w-80 h-80 opacity-10 text-sage pointer-events-none">
+            <svg viewBox="0 0 100 100" fill="currentColor" class="w-full h-full">
+                <path d="M10,90 Q40,30 80,80 Q90,20 40,10 Q10,40 10,90 Z" />
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+            <!-- Left Narrative -->
+            <div class="lg:col-span-7 reveal">
+                <div class="inline-flex items-center gap-2 bg-sage-100 text-sage px-4 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase mb-6 border border-sage-200">
+                    <span class="w-2 h-2 rounded-full bg-sage animate-pulse"></span>
+                    Booking Q3/Q4 Projects
+                </div>
+                <h1 class="text-4xl md:text-6xl lg:text-7xl font-serif text-sage leading-[1.1] mb-6 font-medium">
+                    Turning passive readers into <span class="italic underline decoration-sage-300 underline-offset-4">active buyers</span>.
+                </h1>
+                <p class="text-lg text-charcoal/80 mb-8 max-w-xl font-normal leading-relaxed">
+                    I write clear, SEO-focused copy and high-retention content that tells your brand story, ranks on Search, and commands action. No generic filler. Just high-impact strategy.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
+                    <a href="#contact" class="bg-sage text-cream text-center px-8 py-4 rounded-full font-semibold hover:bg-sage-700 shadow-premium hover:shadow-premium-hover transition-all duration-300">
+                        Let's Work Together
+                    </a>
+                    <a href="#portfolio" class="px-8 py-4 rounded-full font-semibold border border-sage text-sage text-center hover:bg-sage-100 transition-all duration-300 flex items-center justify-center gap-2">
+                        Browse My Work <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="mt-12 pt-8 border-t border-sage-200 grid grid-cols-3 gap-6 max-w-lg">
+                    <div>
+                        <p class="text-3xl font-serif font-bold text-sage">150+</p>
+                        <p class="text-xs text-charcoal/60 uppercase tracking-wider font-semibold mt-1">Articles Published</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-serif font-bold text-sage">3.5M+</p>
+                        <p class="text-xs text-charcoal/60 uppercase tracking-wider font-semibold mt-1">Organic Sessions</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-serif font-bold text-sage">100%</p>
+                        <p class="text-xs text-charcoal/60 uppercase tracking-wider font-semibold mt-1">Tailored Delivery</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right Card Display -->
+            <div class="lg:col-span-5 reveal relative">
+                <div class="bg-white rounded-[2rem] p-8 border border-sage-200/50 shadow-premium relative transform lg:rotate-2 hover:rotate-0 transition-all duration-500 ease-out">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-3 h-3 rounded-full bg-rose-400"></div>
+                        <div class="w-3 h-3 rounded-full bg-amber-400"></div>
+                        <div class="w-3 h-3 rounded-full bg-emerald-400"></div>
+                        <span class="text-xs text-charcoal/40 font-mono ml-auto">claras_workspace.md</span>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="border-b border-sage-100 pb-4">
+                            <span class="text-xs text-sage font-semibold uppercase tracking-widest">Brand Narrative</span>
+                            <h3 class="text-xl font-serif text-sage mt-1 font-semibold">The SaaS Growth Blueprint</h3>
+                            <p class="text-sm text-charcoal/70 mt-2 line-clamp-3 leading-relaxed">
+                                Most companies explain what they do. High-performing startups explain what they <span class="italic font-serif">save you</span>. We rewrote the homepage hero and watched conversion rates climb by 34%.
+                            </p>
+                        </div>
+
+                        <div class="py-4 border-b border-sage-100">
+                            <span class="text-xs text-sage font-semibold uppercase tracking-widest">SEO Optimization</span>
+                            <div class="flex justify-between items-center mt-1">
+                                <span class="text-sm font-semibold text-charcoal">Keyword Focus: "Automated HR Workflows"</span>
+                                <span class="bg-emerald-50 text-emerald-700 text-[10px] font-bold px-2 py-0.5 rounded-full border border-emerald-200">Rank #1</span>
+                            </div>
+                            <div class="w-full bg-sage-100 h-2 rounded-full overflow-hidden mt-3">
+                                <div class="bg-sage h-full w-[94%]" style="transition: width 1.5s ease;"></div>
+                            </div>
+                        </div>
+
+                        <div class="pt-2 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <div class="w-8 h-8 rounded-full bg-sage-200 flex items-center justify-center text-sage">
+                                    <i class="ph ph-shield-check"></i>
+                                </div>
+                                <span class="text-xs text-charcoal/70 font-medium">Plagiarism & AI Free</span>
+                            </div>
+                            <span class="text-xs text-sage font-bold">100% Original Content</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Copy Sandbox Section -->
+    <section id="sandbox" class="py-24 px-6 md:px-12 bg-white relative border-y border-sage-100">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-sage font-bold tracking-widest uppercase text-xs">Proof in Craft</span>
+                <h2 class="text-3xl md:text-5xl font-serif text-sage mt-2">The Copywriting Sandbox</h2>
+                <p class="text-sm text-charcoal/70 mt-4 leading-relaxed">
+                    Good copywriting is invisible until you look at the conversions. Toggle below to witness how professional rewrite transforms a lifeless feature into a compelling, human narrative.
+                </p>
+            </div>
+
+            <!-- Sandbox Control Module -->
+            <div class="reveal bg-cream rounded-3xl p-6 md:p-10 border border-sage-200 shadow-premium max-w-4xl mx-auto">
+                <div class="flex flex-wrap gap-4 justify-between items-center mb-8 pb-6 border-b border-sage-200">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-sage text-cream rounded-xl flex items-center justify-center text-lg">
+                            <i class="ph ph-magic-wand"></i>
+                        </div>
+                        <div>
+                            <p class="font-bold text-sage">Rewrite Studio</p>
+                            <p class="text-xs text-charcoal/60">Choose a scenario to see the copywriting transformation</p>
+                        </div>
+                    </div>
+                    <!-- Scenario Toggles -->
+                    <div class="flex gap-2">
+                        <button onclick="switchScenario('saas')" id="btn-saas" class="scenario-btn px-4 py-2 text-xs font-semibold rounded-lg bg-sage text-cream transition-all duration-300">SaaS Hero</button>
+                        <button onclick="switchScenario('agency')" id="btn-agency" class="scenario-btn px-4 py-2 text-xs font-semibold rounded-lg bg-sage-100 text-sage hover:bg-sage-200 transition-all duration-300">Creative Agency</button>
+                        <button onclick="switchScenario('health')" id="btn-health" class="scenario-btn px-4 py-2 text-xs font-semibold rounded-lg bg-sage-100 text-sage hover:bg-sage-200 transition-all duration-300">Wellness Brand</button>
+                    </div>
+                </div>
+
+                <!-- Sandbox Dual Pane View -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Before Pane -->
+                    <div class="bg-white p-6 rounded-2xl border border-rose-100 shadow-sm relative">
+                        <div class="absolute top-4 right-4 bg-rose-50 text-rose-700 text-[10px] font-bold px-2 py-0.5 rounded-full border border-rose-200">
+                            Ordinary Feature Draft
+                        </div>
+                        <h4 class="font-bold text-rose-900/40 text-sm uppercase tracking-wider mb-4">The Status Quo</h4>
+                        <blockquote id="before-text" class="text-charcoal/70 text-sm leading-relaxed min-h-[120px]">
+                            "Our robust CRM software contains many useful features like drag-and-drop custom pipelines, integration with main emailing systems, and a simple dashboard. Click here to learn more about how it works."
+                        </blockquote>
+                        <div class="mt-6 pt-4 border-t border-rose-50 flex items-center gap-2 text-rose-600 text-xs">
+                            <i class="ph ph-x-circle text-base"></i>
+                            <span>Lacks emotional hook, overly features-focused</span>
+                        </div>
+                    </div>
+
+                    <!-- After Pane -->
+                    <div class="bg-sage-50 p-6 rounded-2xl border border-sage-200 shadow-sm relative">
+                        <div class="absolute top-4 right-4 bg-emerald-100 text-emerald-800 text-[10px] font-bold px-2 py-0.5 rounded-full border border-emerald-200 animate-pulse">
+                            Clara's Copy Edit
+                        </div>
+                        <h4 class="font-bold text-sage text-sm uppercase tracking-wider mb-4">The Rewrite</h4>
+                        <blockquote id="after-text" class="text-sage-900 text-sm font-medium leading-relaxed min-h-[120px] font-serif italic">
+                            "Stop chasing leads across five browser tabs. We consolidated your sales pipeline into one fluid visual dashboard so your team spends less time digging, and more time closing."
+                        </blockquote>
+                        <div class="mt-6 pt-4 border-t border-sage-100 flex items-center gap-2 text-sage text-xs">
+                            <i class="ph ph-check-circle text-base"></i>
+                            <span id="improvement-metrics">Drives 42% higher retention & absolute clarity</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-6 md:px-12 bg-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-20 reveal">
+                <span class="text-sage font-bold tracking-widest uppercase text-xs">Aesthetic & Strategic Scope</span>
+                <h2 class="text-4xl md:text-5xl font-serif text-sage mt-2">Writing Services Focused on Value</h2>
+                <p class="text-sm text-charcoal/70 mt-4 leading-relaxed">
+                    Every asset created is strategically calculated to resonate with target personas, align precisely with search intent, and fit into your content pipeline seamlessly.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-[2rem] border border-sage-200/40 shadow-premium hover:shadow-premium-hover hover:-translate-y-2 transition-all duration-300 group reveal">
+                    <div class="w-14 h-14 bg-sage-100 text-sage rounded-2xl flex items-center justify-center mb-6 group-hover:bg-sage group-hover:text-cream transition-all duration-300">
+                        <i class="ph ph-newspaper text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif text-sage font-semibold mb-3">SEO Blog Writing</h3>
+                    <p class="text-charcoal/70 text-sm leading-relaxed mb-6">
+                        Exhaustively researched, high-retention long-form guides crafted to satisfy complex search intent and lock in sustainable page-one organic real estate.
+                    </p>
+                    <ul class="space-y-2 text-xs font-semibold text-charcoal/80">
+                        <li class="flex items-center gap-2"><i class="ph ph-check text-sage font-bold"></i> Deep competitor SERP analysis</li>
+                        <li class="flex items-center gap-2"><i class="ph ph-check text-sage font-bold"></i> High semantic keyword integration</li>
+                        <li class="flex items-center gap-2"><i class="ph ph-check text-sage font-bold"></i> Custom graphics briefing included</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-[2rem] border border-sage-200/40 shadow-premium hover:shadow-premium-hover hover:-translate-y-2 transition-all duration-300 group reveal" style="transition-delay: 100ms;">
+                    <div class="w-14 h-14 bg-sage-100 text-sage rounded-2xl flex items-center justify-center mb-6 group-hover:bg-sage group-hover:text-cream transition-all duration-300">
+                        <i class="ph ph-cursor-click text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif text-sage font-semibold mb-3">Conversion Copy</h3>
+                    <p class="text-charcoal/70 text-sm leading-relaxed mb-6">
+                        High-converting landing page frameworks, complete homepage audits, and value proposition alignment engineered to skyrocket customer acquisition.
+                    </p>
+                    <ul class="space-y-2 text-xs font-semibold text-charcoal/80">
+                        <li class="flex items-center gap-2"><i class="ph ph-check text-sage font-bold"></i> Customer psychology hooks</li>
+                        <li class="flex items-center gap-2"><i class="ph ph-check text-sage font-bold"></i> Clear wireframe outline layouts</li>
+                        <li class="flex items-center gap-2"><i class="ph ph-check text-sage font-bold"></i> CTA alignment & positioning</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-[2rem] border border-sage-200/40 shadow-premium hover:shadow-premium-hover hover:-translate-y-2 transition-all duration-300 group reveal" style="transition-delay: 200ms;">
+                    <div class="w-14 h-14 bg-sage-100 text-sage rounded-2xl flex items-center justify-center mb-6 group-hover:bg-sage group-hover:text-cream transition-all duration-300">
+                        <i class="ph ph-paper-plane-launch text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif text-sage font-semibold mb-3">Email Newsletters</h3>
+                    <p class="text-charcoal/70 text-sm leading-relaxed mb-6">
+                        Engaging narrative email sequences designed to forge unbreakable relationships with your list and maintain open rates well above standard.
+                    </p>
+                    <ul class="space-y-2 text-xs font-semibold text-charcoal/80">
+                        <li class="flex items-center gap-2"><i class="ph ph-check text-sage font-bold"></i> Split-test ready subject lines</li>
+                        <li class="flex items-center gap-2"><i class="ph ph-check text-sage font-bold"></i> Conversational editorial style</li>
+                        <li class="flex items-center gap-2"><i class="ph ph-check text-sage font-bold"></i> High click-through rate CTAs</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Scope / Project Estimator Widget -->
+    <section id="calculator" class="py-24 px-6 md:px-12 bg-white border-y border-sage-100 relative">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Explainer -->
+                <div class="lg:col-span-5 reveal">
+                    <span class="text-sage font-bold tracking-widest uppercase text-xs">Transparent Planning</span>
+                    <h2 class="text-3xl md:text-5xl font-serif text-sage mt-2 mb-6">Scope Your Copy Project</h2>
+                    <p class="text-sm text-charcoal/80 mb-6 leading-relaxed">
+                        Planning your marketing budget shouldn't involve endless email back-and-forths. Use my interactive Scope Planner to select your content goals, choose a volume count, and get a realistic concept turnaround immediately.
+                    </p>
+                    <div class="flex items-center gap-3 bg-cream p-4 rounded-2xl border border-sage-200">
+                        <i class="ph ph-info text-2xl text-sage"></i>
+                        <p class="text-xs text-charcoal/70">
+                            Estimates are based on standard copy complexity, industry-level market rates, and current delivery pipeline availability.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Interactive Widget Card -->
+                <div class="lg:col-span-7 reveal">
+                    <div class="bg-cream rounded-3xl p-6 md:p-10 border border-sage-200 shadow-premium">
+                        <!-- Step 1: Format Selection -->
+                        <div class="mb-8">
+                            <label class="block text-xs font-bold uppercase tracking-wider text-sage mb-3">1. Select Asset Type</label>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                                <button type="button" onclick="updateCalculator('blog')" id="calc-blog" class="calc-type-btn p-3 text-xs font-semibold rounded-xl border border-sage bg-sage text-cream text-center transition-all">
+                                    SEO Article
+                                </button>
+                                <button type="button" onclick="updateCalculator('copy')" id="calc-copy" class="calc-type-btn p-3 text-xs font-semibold rounded-xl border border-sage-200 bg-white text-sage text-center hover:bg-sage-50 transition-all">
+                                    Landing Page
+                                </button>
+                                <button type="button" onclick="updateCalculator('email')" id="calc-email" class="calc-type-btn p-3 text-xs font-semibold rounded-xl border border-sage-200 bg-white text-sage text-center hover:bg-sage-50 transition-all">
+                                    Email Drip
+                                </button>
+                                <button type="button" onclick="updateCalculator('ebook')" id="calc-ebook" class="calc-type-btn p-3 text-xs font-semibold rounded-xl border border-sage-200 bg-white text-sage text-center hover:bg-sage-50 transition-all">
+                                    Ebook / Guide
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Slider -->
+                        <div class="mb-8">
+                            <div class="flex justify-between items-center mb-3">
+                                <label class="text-xs font-bold uppercase tracking-wider text-sage">2. Project Word Count / Volume</label>
+                                <span id="word-count-display" class="bg-sage text-cream px-3 py-1 rounded-full text-xs font-bold font-mono">1500 Words</span>
+                            </div>
+                            <input type="range" id="word-slider" min="500" max="5000" step="100" value="1500" class="w-full h-2 bg-sage-200 rounded-lg appearance-none cursor-pointer accent-sage" oninput="handleSliderChange()">
+                            <div class="flex justify-between text-[10px] text-charcoal/50 font-semibold uppercase tracking-wider mt-2">
+                                <span>500 words</span>
+                                <span>2,500 words</span>
+                                <span>5,000 words</span>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Fast Track Addon Toggle -->
+                        <div class="mb-8 p-4 bg-white/60 rounded-xl border border-sage-100 flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <i class="ph ph-lightning text-xl text-sage"></i>
+                                <div>
+                                    <p class="text-xs font-bold text-sage uppercase tracking-wider">Priority Rush-Delivery</p>
+                                    <p class="text-[10px] text-charcoal/60">Delivers in half the time (+20% priority fee)</p>
+                                </div>
+                            </div>
+                            <label class="relative inline-flex items-center cursor-pointer">
+                                <input type="checkbox" id="rush-toggle" class="sr-only peer" onchange="updateCalculator()">
+                                <div class="w-11 h-6 bg-sage-200 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-sage"></div>
+                            </label>
+                        </div>
+
+                        <!-- Outputs Display Panel -->
+                        <div class="bg-white p-6 rounded-2xl border border-sage-200 shadow-sm grid grid-cols-2 gap-4 text-center">
+                            <div>
+                                <p class="text-[10px] text-charcoal/50 uppercase tracking-widest font-bold">Est. Value Score</p>
+                                <p id="calc-price" class="text-3xl font-serif font-bold text-sage mt-1">$450</p>
+                            </div>
+                            <div>
+                                <p class="text-[10px] text-charcoal/50 uppercase tracking-widest font-bold">Project Turnaround</p>
+                                <p id="calc-delivery" class="text-3xl font-serif font-bold text-sage mt-1">4-5 Days</p>
+                            </div>
+                        </div>
+
+                        <!-- Instant Action Button -->
+                        <button onclick="applyEstimate()" class="w-full bg-sage hover:bg-sage-700 text-cream font-bold text-sm py-4 rounded-xl mt-6 shadow-premium hover:shadow-premium-hover transition-all flex items-center justify-center gap-2">
+                            Request This Exact Scope <i class="ph ph-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-24 px-6 md:px-12 bg-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal">
+                <div>
+                    <span class="text-sage font-bold tracking-widest uppercase text-xs">Aesthetic Samples</span>
+                    <h2 class="text-4xl md:text-5xl font-serif text-sage mt-2">Case Studies & Content Samples</h2>
+                </div>
+                
+                <!-- Category Filters -->
+                <div class="flex flex-wrap gap-2 mt-6 md:mt-0 font-medium">
+                    <button onclick="filterPortfolio('all')" id="filter-all" class="portfolio-filter-btn px-4 py-2 text-xs rounded-full bg-sage text-cream transition-all">All Projects</button>
+                    <button onclick="filterPortfolio('saas')" id="filter-saas" class="portfolio-filter-btn px-4 py-2 text-xs rounded-full bg-white text-sage hover:bg-sage-100 transition-all">SaaS Content</button>
+                    <button onclick="filterPortfolio('ecommerce')" id="filter-ecommerce" class="portfolio-filter-btn px-4 py-2 text-xs rounded-full bg-white text-sage hover:bg-sage-100 transition-all">E-Commerce Copy</button>
+                    <button onclick="filterPortfolio('newsletters')" id="filter-newsletters" class="portfolio-filter-btn px-4 py-2 text-xs rounded-full bg-white text-sage hover:bg-sage-100 transition-all">Editorial / Newsletter</button>
+                </div>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="portfolio-item bg-white rounded-[2rem] border border-sage-200/40 p-8 shadow-premium relative group reveal" data-category="saas">
+                    <div class="flex justify-between items-start mb-6">
+                        <span class="bg-sage-100 text-sage text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">SaaS Content</span>
+                        <button onclick="openModal('saas-case')" class="w-10 h-10 bg-cream group-hover:bg-sage group-hover:text-cream rounded-full flex items-center justify-center text-sage transition-all duration-300">
+                            <i class="ph ph-arrow-up-right text-lg"></i>
+                        </button>
+                    </div>
+                    <h3 class="text-2xl font-serif text-sage font-semibold mb-3">AI Engine optimization breakdown</h3>
+                    <p class="text-charcoal/70 text-sm leading-relaxed mb-6">
+                        An in-depth, original research guide on scaling AI search ranking visibility. Ranked page 1 inside 18 days.
+                    </p>
+                    <div class="border-t border-sage-100 pt-4 flex items-center justify-between text-xs text-charcoal/60 font-medium">
+                        <span>Read Time: 8 min</span>
+                        <span class="text-sage font-bold">+140% Lead Uplift</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-item bg-white rounded-[2rem] border border-sage-200/40 p-8 shadow-premium relative group reveal" data-category="ecommerce" style="transition-delay: 100ms;">
+                    <div class="flex justify-between items-start mb-6">
+                        <span class="bg-sage-100 text-sage text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">E-Commerce Copy</span>
+                        <button onclick="openModal('eco-case')" class="w-10 h-10 bg-cream group-hover:bg-sage group-hover:text-cream rounded-full flex items-center justify-center text-sage transition-all duration-300">
+                            <i class="ph ph-arrow-up-right text-lg"></i>
+                        </button>
+                    </div>
+                    <h3 class="text-2xl font-serif text-sage font-semibold mb-3">Looming Woods Organic Skincare</h3>
+                    <p class="text-charcoal/70 text-sm leading-relaxed mb-6">
+                        Sensory-driven landing page architecture that transformed a standard catalog into an eco-friendly narrative experience.
+                    </p>
+                    <div class="border-t border-sage-100 pt-4 flex items-center justify-between text-xs text-charcoal/60 font-medium">
+                        <span>Read Time: 5 min</span>
+                        <span class="text-sage font-bold">14.6% Conversion Rate</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-item bg-white rounded-[2rem] border border-sage-200/40 p-8 shadow-premium relative group reveal" data-category="newsletters" style="transition-delay: 200ms;">
+                    <div class="flex justify-between items-start mb-6">
+                        <span class="bg-sage-100 text-sage text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full">Editorial / Newsletter</span>
+                        <button onclick="openModal('news-case')" class="w-10 h-10 bg-cream group-hover:bg-sage group-hover:text-cream rounded-full flex items-center justify-center text-sage transition-all duration-300">
+                            <i class="ph ph-arrow-up-right text-lg"></i>
+                        </button>
+                    </div>
+                    <h3 class="text-2xl font-serif text-sage font-semibold mb-3">The Weekly Sync (Tech Editorial)</h3>
+                    <p class="text-charcoal/70 text-sm leading-relaxed mb-6">
+                        A curated lifestyle/technology newsletter designed for startup founders, averaging an organic open rate of 48%.
+                    </p>
+                    <div class="border-t border-sage-100 pt-4 flex items-center justify-between text-xs text-charcoal/60 font-medium">
+                        <span>Read Time: 4 min</span>
+                        <span class="text-sage font-bold">48.2% Avg Open Rate</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About and Philosophy Section -->
+    <section id="about" class="py-24 px-6 md:px-12 bg-white relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                <!-- About Side Graphics -->
+                <div class="lg:col-span-5 reveal relative">
+                    <div class="aspect-[4/5] bg-cream rounded-[3rem] border-2 border-sage-100 relative overflow-hidden flex flex-col justify-between p-10">
+                        <!-- Abstract botanical leaf line-art -->
+                        <div class="absolute inset-0 opacity-[0.04] text-sage pointer-events-none p-12">
+                            <svg viewBox="0 0 100 100" fill="currentColor" class="w-full h-full">
+                                <path d="M50,0 Q10,35 10,75 C10,90 20,100 50,100 C80,100 90,90 90,75 Q90,35 50,0 Z"/>
+                            </svg>
+                        </div>
+                        
+                        <div class="flex justify-between items-start z-10">
+                            <span class="font-serif italic text-2xl text-sage">meet clara</span>
+                            <div class="w-10 h-10 rounded-full bg-sage flex items-center justify-center text-cream">
+                                <i class="ph ph-pen-nib"></i>
+                            </div>
+                        </div>
+
+                        <div class="z-10 mt-12">
+                            <h3 class="text-3xl font-serif text-sage font-bold mb-4">Clara Vance</h3>
+                            <p class="text-sm text-charcoal/80 leading-relaxed italic">
+                                "The best copy isn't the loudest. It's the one that listens to what the user wants to solve and presents the absolute path of least resistance."
+                            </p>
+                        </div>
+
+                        <div class="pt-6 border-t border-sage-200 z-10 flex items-center justify-between">
+                            <span class="text-xs text-charcoal/50 font-semibold tracking-wider uppercase">BA, Journalism & Design</span>
+                            <span class="text-xs bg-sage text-cream font-bold px-3 py-1 rounded-full">NYC / Remote</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Strategy -->
+                <div class="lg:col-span-7 reveal">
+                    <span class="text-sage font-bold tracking-widest uppercase text-xs font-semibold">My Philosophy</span>
+                    <h2 class="text-3xl md:text-5xl font-serif text-sage mt-2 mb-6">Writing high-performance copy that respects the reader's intelligence.</h2>
+                    <p class="text-charcoal/80 text-sm leading-relaxed mb-6">
+                        With over 6 years inside high-growth brand environments, I bridge the gap between technical search marketing criteria and authentic creative voice. I believe modern consumers can spot low-value AI summaries from a mile away. To rank and convert today, you need customized expert content.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-6 border-t border-sage-100">
+                        <div>
+                            <h4 class="font-bold text-sage mb-2 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-sage"></span> In-Depth Research Phase
+                            </h4>
+                            <p class="text-xs text-charcoal/70 leading-relaxed">
+                                I spend the first week of any project auditing your competitors and interviewing internal product leads before putting single word on paper.
+                            </p>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sage mb-2 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-sage"></span> Clear Strategy Over Fluff
+                            </h4>
+                            <p class="text-xs text-charcoal/70 leading-relaxed">
+                                No passive word stuffing. Each paragraph is optimized for readability, structural scanning, and immediate keyword intent satisfaction.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="py-24 px-6 md:px-12 bg-cream overflow-hidden">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-sage font-bold tracking-widest uppercase text-xs">Collaborator Trust</span>
+                <h2 class="text-3xl md:text-5xl font-serif text-sage mt-2">What Partners Say</h2>
+            </div>
+
+            <!-- Custom Interactive Testimonial Slider / Rotator -->
+            <div class="reveal max-w-4xl mx-auto relative bg-white border border-sage-200 p-8 md:p-14 rounded-[3rem] shadow-premium">
+                <!-- Testimonial Slides -->
+                <div id="testimonial-container" class="transition-opacity duration-300">
+                    <p id="testimonial-quote" class="text-lg md:text-2xl font-serif text-sage italic leading-relaxed">
+                        "Clara completely redefined how we present our complex analytics tool. Our homepage conversion rate immediately went up by 34% within weeks of integrating her copy rewrite. Her design-aware, user-focused layout blueprints made implementation effortless."
+                    </p>
+                    <div class="mt-8 pt-6 border-t border-sage-100 flex items-center justify-between">
+                        <div>
+                            <p id="testimonial-author" class="font-bold text-sage">Marc Jacobs</p>
+                            <p id="testimonial-role" class="text-xs text-charcoal/60">VP of Marketing, Datastitch</p>
+                        </div>
+                        <span class="text-xs text-cream bg-sage font-semibold uppercase tracking-wider px-3 py-1 rounded-full">Fintech SaaS</span>
+                    </div>
+                </div>
+
+                <!-- Custom Navigation Dots at Bottom -->
+                <div class="flex gap-2 justify-center mt-8">
+                    <button onclick="switchTestimonial(0)" id="dot-0" class="w-2.5 h-2.5 rounded-full bg-sage transition-all duration-300"></button>
+                    <button onclick="switchTestimonial(1)" id="dot-1" class="w-2.5 h-2.5 rounded-full bg-sage-200 hover:bg-sage transition-all duration-300"></button>
+                    <button onclick="switchTestimonial(2)" id="dot-2" class="w-2.5 h-2.5 rounded-full bg-sage-200 hover:bg-sage transition-all duration-300"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="py-24 px-6 md:px-12 bg-white relative border-t border-sage-100">
+        <div class="max-w-4xl mx-auto bg-sage text-cream rounded-[3rem] p-8 md:p-16 relative overflow-hidden shadow-premium reveal">
+            <!-- Background element -->
+            <div class="absolute -top-32 -right-32 w-80 h-80 bg-cream rounded-full opacity-5 filter blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 text-center mb-12">
+                <span class="text-cream/70 font-bold tracking-widest uppercase text-xs">Let's Connect</span>
+                <h2 class="text-3xl md:text-5xl font-serif mt-2 mb-4">Start telling better stories</h2>
+                <p class="text-cream/80 text-sm max-w-lg mx-auto leading-relaxed">
+                    Have an upcoming project or need advice on your SEO layout? Fill out the brief form below and I'll follow up personally inside 24 business hours.
+                </p>
+            </div>
+
+            <!-- Custom Form Integration with Native Verification -->
+            <form id="contact-form" class="relative z-10 space-y-6" onsubmit="handleFormSubmit(event)">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label for="name" class="block text-xs font-bold uppercase tracking-wider mb-2 text-cream/95">Your Name</label>
+                        <input type="text" id="name" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3.5 text-cream placeholder-cream/40 focus:ring-cream/40" placeholder="E.g., Alexander" required>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-xs font-bold uppercase tracking-wider mb-2 text-cream/95">Your Email</label>
+                        <input type="email" id="email" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3.5 text-cream placeholder-cream/40 focus:ring-cream/40" placeholder="alex@company.com" required>
+                    </div>
+                </div>
+                <div>
+                    <label for="goal" class="block text-xs font-bold uppercase tracking-wider mb-2 text-cream/95">Project Goal</label>
+                    <select id="goal" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3.5 text-cream focus:ring-cream/40 appearance-none">
+                        <option value="seo-strategy" class="text-sage font-medium">Full SEO content strategy</option>
+                        <option value="copywrite" class="text-sage font-medium">High converting landing page copy</option>
+                        <option value="newsletter" class="text-sage font-medium">Recurring email campaign newsletters</option>
+                        <option value="custom" class="text-sage font-medium">Other / Custom scope consultation</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="brief" class="block text-xs font-bold uppercase tracking-wider mb-2 text-cream/95">Project Details</label>
+                    <textarea id="brief" rows="4" class="w-full bg-white/10 border border-white/20 rounded-xl px-4 py-3.5 text-cream placeholder-cream/40 focus:ring-cream/40 resize-none" placeholder="Tell me a bit about your product and target audience..." required></textarea>
+                </div>
+                <button type="submit" class="w-full bg-cream hover:bg-cream/90 text-sage font-bold text-sm py-4 rounded-xl transition-all shadow-lg hover:shadow-xl flex items-center justify-center gap-2">
+                    Send Project Inquiry <i class="ph ph-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- UI Notification System instead of alerts -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 max-w-sm bg-sage border border-sage-100 shadow-2xl rounded-2xl p-4 flex items-start gap-3">
+        <div class="w-8 h-8 rounded-full bg-cream text-sage flex items-center justify-center shrink-0">
+            <i class="ph ph-check-circle text-xl"></i>
+        </div>
+        <div>
+            <p id="toast-title" class="font-bold text-cream text-sm">Message Received</p>
+            <p id="toast-desc" class="text-xs text-cream/80 mt-1">Thank you! Your project details have been recorded safely.</p>
+        </div>
+    </div>
+
+    <!-- Portfolio Modals System -->
+    <div id="portfolio-modal" class="fixed inset-0 bg-sage-900/60 backdrop-blur-sm z-50 hidden justify-center items-center p-4">
+        <div class="bg-cream max-w-2xl w-full rounded-[2.5rem] border border-sage-200 shadow-2xl p-8 md:p-12 relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal()" class="absolute top-6 right-6 w-10 h-10 bg-sage-100 text-sage rounded-full flex items-center justify-center hover:bg-sage-200 transition-colors">
+                <i class="ph ph-x text-lg"></i>
+            </button>
+            <div id="modal-content-area" class="space-y-6">
+                <!-- Injected via JavaScript dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Editorial Footer -->
+    <footer class="bg-cream py-16 px-6 md:px-12 border-t border-sage-200/50">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-2">
+                <span class="font-serif italic text-2xl font-bold text-sage">c.v.</span>
+                <span class="w-1.5 h-1.5 rounded-full bg-sage"></span>
+                <span class="text-xs text-charcoal/50 font-medium">Copywriting Studio &copy; <span id="year"></span></span>
+            </div>
+            
+            <div class="flex gap-8 text-xs font-semibold text-charcoal/60 uppercase tracking-wider">
+                <a href="#about" class="hover:text-sage">About</a>
+                <a href="#services" class="hover:text-sage">Services</a>
+                <a href="#portfolio" class="hover:text-sage">Work</a>
+                <a href="#calculator" class="hover:text-sage">Planner</a>
+            </div>
+
+            <div class="flex gap-4">
+                <a href="#" class="w-10 h-10 bg-white border border-sage-200 rounded-full flex items-center justify-center text-sage hover:bg-sage hover:text-cream transition-all duration-300">
+                    <i class="ph ph-linkedin-logo"></i>
+                </a>
+                <a href="#" class="w-10 h-10 bg-white border border-sage-200 rounded-full flex items-center justify-center text-sage hover:bg-sage hover:text-cream transition-all duration-300">
+                    <i class="ph ph-twitter-logo"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Interactions and Functional JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set current year in footer
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // Setup Mobile Menu Elements
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const closeMenuBtn = document.getElementById('close-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function openMenu() {
+                mobileMenu.classList.remove('hidden');
+                mobileMenu.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeMenu() {
+                mobileMenu.classList.add('hidden');
+                mobileMenu.classList.remove('flex');
+                document.body.style.overflow = '';
+            }
+
+            mobileMenuBtn.addEventListener('click', openMenu);
+            closeMenuBtn.addEventListener('click', closeMenu);
+            mobileLinks.forEach(link => link.addEventListener('click', closeMenu));
+
+            // Setup Navigation Scroll Visuals
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 40) {
+                    navbar.classList.add('bg-cream/90', 'backdrop-blur-md', 'shadow-sm', 'py-4');
+                    navbar.classList.remove('py-6');
+                } else {
+                    navbar.classList.remove('bg-cream/90', 'backdrop-blur-md', 'shadow-sm', 'py-4');
+                    navbar.classList.add('py-6');
+                }
+            });
+
+            // Intersection Observer Reveal Animation setup
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealOptions = {
+                threshold: 0.1,
+                rootMargin: "0px 0px -40px 0px"
+            };
+
+            const revealOnScroll = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, revealOptions);
+
+            revealElements.forEach(el => revealOnScroll.observe(el));
+
+            // Start estimator initial load calculations
+            updateCalculator('blog');
+        });
+
+        /* Copywriting Sandbox Scenario Manager */
+        const scenarios = {
+            saas: {
+                before: `"Our robust CRM software contains many useful features like drag-and-drop custom pipelines, integration with main emailing systems, and a simple dashboard. Click here to learn more about how it works."`,
+                after: `"Stop chasing leads across five browser tabs. We consolidated your sales pipeline into one fluid visual dashboard so your team spends less time digging, and more time closing."`,
+                metrics: "Drives 42% higher retention & absolute clarity"
+            },
+            agency: {
+                before: `"We are an integrated, award-winning boutique agency of experienced creators, marketers, and developers specializing in bespoke end-to-end design configurations for forward-thinking clients globally."`,
+                after: `"The best brands don't design products; they build loyalty loops. We help enterprise scale companies rethink layout logic and command premium market rates through aesthetic clarity."`,
+                metrics: "Fosters 28% higher consumer brand authority rating"
+            },
+            health: {
+                before: `"Our natural dietary supplements contain vitamins and pure plant-derived minerals designed to help keep your immune system working correctly every day of the year. Place your order now."`,
+                after: `"Burnout shouldn't be your default state. Recharge your physical vitality with clean, adaptogenic formulas that protect your nervous system and help you wake up with consistent morning focus."`,
+                metrics: "Reduces brand bounce rate by 31%"
+            }
+        };
+
+        function switchScenario(key) {
+            // Update button states
+            document.querySelectorAll('.scenario-btn').forEach(btn => {
+                btn.className = "scenario-btn px-4 py-2 text-xs font-semibold rounded-lg bg-sage-100 text-sage hover:bg-sage-200 transition-all duration-300";
+            });
+            document.getElementById(`btn-${key}`).className = "scenario-btn px-4 py-2 text-xs font-semibold rounded-lg bg-sage text-cream transition-all duration-300";
+
+            // Update text Content with smooth transition opacity effect
+            const beforeText = document.getElementById('before-text');
+            const afterText = document.getElementById('after-text');
+            const metricsText = document.getElementById('improvement-metrics');
+
+            beforeText.style.opacity = '0';
+            afterText.style.opacity = '0';
+            
+            setTimeout(() => {
+                beforeText.textContent = scenarios[key].before;
+                afterText.textContent = scenarios[key].after;
+                metricsText.textContent = scenarios[key].metrics;
+                beforeText.style.opacity = '1';
+                afterText.style.opacity = '1';
+            }, 150);
+        }
+
+        /* Scope & Budget Cost Calculator Functional Logic */
+        let activeCalcType = 'blog';
+
+        const calculatorConfigs = {
+            blog: { minWords: 500, maxWords: 4000, baseRate: 0.25, timeFactor: 0.002 },
+            copy: { minWords: 300, maxWords: 2000, baseRate: 0.50, timeFactor: 0.0035 },
+            email: { minWords: 200, maxWords: 1500, baseRate: 0.45, timeFactor: 0.003 },
+            ebook: { minWords: 1500, maxWords: 5000, baseRate: 0.30, timeFactor: 0.0018 }
+        };
+
+        function updateCalculator(type) {
+            if (type) {
+                activeCalcType = type;
+                // Highlight correct button
+                document.querySelectorAll('.calc-type-btn').forEach(btn => {
+                    btn.className = "calc-type-btn p-3 text-xs font-semibold rounded-xl border border-sage-200 bg-white text-sage text-center hover:bg-sage-50 transition-all";
+                });
+                document.getElementById(`calc-${type}`).className = "calc-type-btn p-3 text-xs font-semibold rounded-xl border border-sage bg-sage text-cream text-center transition-all";
+                
+                // Adjust slider boundaries according to content type parameters
+                const config = calculatorConfigs[type];
+                const slider = document.getElementById('word-slider');
+                slider.min = config.minWords;
+                slider.max = config.maxWords;
+                slider.value = Math.max(config.minWords, Math.min(slider.value, config.maxWords));
+            }
+
+            handleSliderChange();
+        }
+
+        function handleSliderChange() {
+            const slider = document.getElementById('word-slider');
+            const wordsVal = parseInt(slider.value);
+            
+            // Format labels
+            document.getElementById('word-count-display').textContent = `${wordsVal.toLocaleString()} Words`;
+
+            const config = calculatorConfigs[activeCalcType];
+            
+            // Calculation formulas
+            let calculatedCost = wordsVal * config.baseRate;
+            let deliveryDays = Math.ceil(wordsVal * config.timeFactor);
+
+            // Turnaround edge limits safety
+            if (deliveryDays < 2) deliveryDays = 2;
+
+            // Priority Delivery surcharge
+            const isRush = document.getElementById('rush-toggle').checked;
+            if (isRush) {
+                calculatedCost = calculatedCost * 1.25;
+                deliveryDays = Math.ceil(deliveryDays * 0.5);
+                if (deliveryDays < 1) deliveryDays = 1;
+            }
+
+            // Display values inside DOM elements safely
+            document.getElementById('calc-price').textContent = `$${Math.round(calculatedCost).toLocaleString()}`;
+            document.getElementById('calc-delivery').textContent = deliveryDays === 1 ? `1 Day` : `${deliveryDays}-${deliveryDays + 1} Days`;
+        }
+
+        function applyEstimate() {
+            const slider = document.getElementById('word-slider');
+            const price = document.getElementById('calc-price').textContent;
+            const days = document.getElementById('calc-delivery').textContent;
+            
+            // Populate contact form brief with the calculator scope instantly
+            const selectMap = {
+                blog: "Full SEO content strategy",
+                copy: "High converting landing page copy",
+                email: "Recurring email campaign newsletters",
+                ebook: "Other / Custom scope consultation"
+            };
+            
+            document.getElementById('goal').value = document.getElementById('goal').querySelector(`option[text="${selectMap[activeCalcType]}"]`)?.value || 'custom';
+            
+            document.getElementById('brief').value = `Hi Clara, I want to discuss a custom project of approximately ${slider.value} words (${activeCalcType} style) under an estimated value benchmark of ${price} with priority status: ${document.getElementById('rush-toggle').checked ? 'YES' : 'NO'}. Let's discuss details!`;
+            
+            // Scroll to form cleanly
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            
+            // Show micro validation toast feedback
+            showToast("Scope Applied", "Inquiry details populated dynamically with your custom planner calculations!");
+        }
+
+        /* Portfolio Modal & Filtering Module */
+        const modalContents = {
+            'saas-case': {
+                title: "Scaling AI engine Search Visibility",
+                category: "SaaS Content Strategy",
+                stats: "+140% Lead Uplift | Rank #1 within 18 Days",
+                body: `
+                    <h4 class="font-bold text-sage text-base mb-2">The Challenge</h4>
+                    <p class="text-charcoal/80 text-sm leading-relaxed mb-4">
+                        Our client launched a revolutionary deep-learning model API but struggled to compete against older legacy platforms ranking on generic terms. They needed to lock down high-relevance search traffic without running endless paid ads.
+                    </p>
+                    <h4 class="font-bold text-sage text-base mb-2">My Strategy</h4>
+                    <p class="text-charcoal/80 text-sm leading-relaxed mb-4">
+                        Instead of generic software feature pages, we published a 3,500-word authoritative breakdown titled "The Mechanical Anatomy of LLM Search Visibility." By answering niche questions and providing visual markdown files, we satisfied search intent instantly.
+                    </p>
+                    <div class="bg-sage-50 p-4 rounded-xl border border-sage-100 text-xs text-sage font-mono mb-4">
+                        Primary Keyphrase: "LLM semantic search framework"<br>
+                        Secondary Search Volume: 14.5k monthly searches<br>
+                        Position Gained: #1 organically globally
+                    </div>
+                `
+            },
+            'eco-case': {
+                title: "Looming Woods Organic Skincare Architecture",
+                category: "E-Commerce Copywriting",
+                stats: "14.6% Conversion Rate Optimization",
+                body: `
+                    <h4 class="font-bold text-sage text-base mb-2">The Challenge</h4>
+                    <p class="text-charcoal/80 text-sm leading-relaxed mb-4">
+                        A boutique skincare brand suffered from a 1.2% conversion rate. Their current product descriptions read like clinical reports rather than comforting organic lifestyle experiences.
+                    </p>
+                    <h4 class="font-bold text-sage text-base mb-2">My Strategy</h4>
+                    <p class="text-charcoal/80 text-sm leading-relaxed mb-4">
+                        I restructured the checkout page hierarchy and product descriptions using sensory and nostalgic narratives. We shifted focus from biochemical ingredients to daily morning wellness rituals, building emotional context prior to the purchase decision.
+                    </p>
+                    <div class="bg-sage-50 p-4 rounded-xl border border-sage-100 text-xs text-sage font-mono mb-4">
+                        Conversion uplift: +11.2% point gains<br>
+                        Average Basket Value: Increased from $42 to $78<br>
+                        Add-to-cart clicks: Over double the baseline
+                    </div>
+                `
+            },
+            'news-case': {
+                title: "The Weekly Sync Editorial Newsletter",
+                category: "Creative Newsletters",
+                stats: "48.2% Average Open Rate | 12,000 Subscribers",
+                body: `
+                    <h4 class="font-bold text-sage text-base mb-2">The Challenge</h4>
+                    <p class="text-charcoal/80 text-sm leading-relaxed mb-4">
+                        A growing tech community was experiencing decreasing list metrics. Subscribers were suffering from fatigue due to constant promotion blasts.
+                    </p>
+                    <h4 class="font-bold text-sage text-base mb-2">My Strategy</h4>
+                    <p class="text-charcoal/80 text-sm leading-relaxed mb-4">
+                        I pivoted their distribution layout into a structured, highly conversational digests column. Every Thursday, we focused on practical stories written without corporate jargon, treating the newsletter like a high-value letter from a professional colleague.
+                    </p>
+                    <div class="bg-sage-50 p-4 rounded-xl border border-sage-100 text-xs text-sage font-mono mb-4">
+                        Average Click Rate: 9.4%<br>
+                        Total List Unsubscribes: Reduced by 75%<br>
+                        Organic Growth: 2,400+ new leads inside 6 weeks
+                    </div>
+                `
+            }
+        };
+
+        function filterPortfolio(category) {
+            // Adjust active filter buttons class
+            document.querySelectorAll('.portfolio-filter-btn').forEach(btn => {
+                btn.className = "portfolio-filter-btn px-4 py-2 text-xs rounded-full bg-white text-sage hover:bg-sage-100 transition-all";
+            });
+            document.getElementById(`filter-${category}`).className = "portfolio-filter-btn px-4 py-2 text-xs rounded-full bg-sage text-cream transition-all";
+
+            // Filter actual DOM items
+            document.querySelectorAll('.portfolio-item').forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        function openModal(id) {
+            const modal = document.getElementById('portfolio-modal');
+            const data = modalContents[id];
+            
+            if (!data) return;
+
+            const contentArea = document.getElementById('modal-content-area');
+            contentArea.innerHTML = `
+                <div>
+                    <span class="text-sage text-[10px] font-bold uppercase tracking-widest bg-sage-100 px-3 py-1 rounded-full">${data.category}</span>
+                    <h3 class="text-3xl font-serif text-sage font-bold mt-4">${data.title}</h3>
+                    <p class="text-xs font-semibold text-emerald-700 bg-emerald-50 border border-emerald-100 px-3 py-1.5 rounded-lg mt-3 inline-block">${data.stats}</p>
+                </div>
+                <div class="border-t border-sage-100 pt-6">
+                    ${data.body}
+                </div>
+                <div class="pt-4 flex justify-end">
+                    <button onclick="closeModal()" class="bg-sage text-cream text-xs font-bold px-6 py-3 rounded-full hover:bg-sage-700 transition-all">Close Project Details</button>
+                </div>
+            `;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('portfolio-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal when background clicked
+        window.addEventListener('click', (e) => {
+            const modal = document.getElementById('portfolio-modal');
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        /* Beautiful Testimonials Carousel Controller */
+        const testimonials = [
+            {
+                quote: `"Clara completely redefined how we present our complex analytics tool. Our homepage conversion rate immediately went up by 34% within weeks of integrating her copy rewrite. Her design-aware, user-focused layout blueprints made implementation effortless."`,
+                author: "Marc Jacobs",
+                role: "VP of Marketing, Datastitch",
+                badge: "Fintech SaaS"
+            },
+            {
+                quote: `"We struggled to translate scientific language into relatable, consumer-friendly stories. Clara stepped in, conducted interviews, and delivered three articles that generated thousands of organic page-one visitors in two months flat."`,
+                author: "Leah Cross",
+                role: "Co-founder, Botanica Oils",
+                badge: "Wellness Brand"
+            },
+            {
+                quote: `"Working with Clara was the easiest business decision I made this fiscal year. She doesn't just draft sentences; she acts as a growth advisor who audits customer funnels with precision. Absolute game-changer."`,
+                author: "Devon Thorne",
+                role: "Head of Product, WorkSync",
+                badge: "Enterprise SaaS"
+            }
+        ];
+
+        function switchTestimonial(index) {
+            // Update active state visual dots
+            for (let i = 0; i < 3; i++) {
+                const dot = document.getElementById(`dot-${i}`);
+                if (i === index) {
+                    dot.className = "w-2.5 h-2.5 rounded-full bg-sage transition-all duration-300";
+                } else {
+                    dot.className = "w-2.5 h-2.5 rounded-full bg-sage-200 hover:bg-sage transition-all duration-300";
+                }
+            }
+
+            const quoteEl = document.getElementById('testimonial-quote');
+            const authorEl = document.getElementById('testimonial-author');
+            const roleEl = document.getElementById('testimonial-role');
+            const container = document.getElementById('testimonial-container');
+
+            container.style.opacity = '0';
+            setTimeout(() => {
+                quoteEl.textContent = testimonials[index].quote;
+                authorEl.textContent = testimonials[index].author;
+                roleEl.textContent = testimonials[index].role;
+                container.style.opacity = '1';
+            }, 200);
+        }
+
+        /* Beautiful Toast Notification Trigger */
+        function showToast(title, desc) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-desc').textContent = desc;
+
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 5000);
+        }
+
+        /* Contact Form Event Handler */
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const brief = document.getElementById('brief').value;
+
+            // Trigger beautiful interactive toast notification feedback instead of dangerous native alerts
+            showToast(
+                "Inquiry Received!",
+                `Thanks ${name}! Clara has received your submission and will email you back at ${email} shortly.`
+            );
+
+            // Clean the input fields
+            document.getElementById('contact-form').reset();
+        }
+    </script>
+</body>
+</html>
